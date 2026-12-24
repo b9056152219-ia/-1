@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#112236">
+<title>33-igrushki • Электротранспорт в Коврове</title>
+<meta name="description" content="Как выбрать электровелосипед для Коврова. Подбор по маршруту, сравнение моделей и консультация магазина 33-igrushki.">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./models.js"></script>
+<script defer src="./shop.js"></script>
+</head>
+<body id="start">
+<header><div class="wrap bar">
+<a href="#start" class="logo" aria-label="33-igrushki, главная"><b>33</b>igrushki</a>
+<nav><a href="#catalog">Каталог</a><a href="#guide">Как выбрать</a><a href="#faq">Вопросы</a></nav>
+<span class="location"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Ковров</span>
+<a class="btn dark" href="https://vk.ru/33igrushki33" target="_blank" rel="noopener noreferrer">Написать в VK ↗</a>
+</div></header>
+<main>
+<section class="hero">
+<div class="wrap">
+<div class="tag"><i></i>Электротранспорт в Коврове</div>
+<h1>По городу<br>на двух колёсах<span>.</span></h1>
+<p>Подберите электровелосипед для работы,<br>прогулок или ежедневных поездок.</p>
+<div class="actions"><a href="#catalog" class="btn orange">В каталог <span>↓</span></a><button class="btn glass" data-ask="">Помочь с выбором</button></div>
+</div>
+</section>
+<section class="wrap section" id="catalog">
+<div class="row"><h2>Каталог моделей</h2><button id="compare" class="btn dark" hidden>Сравнить</button></div>
+<div id="filters" hidden>
+<div class="tools"><input type="search" id="query" placeholder="Поиск по модели" aria-label="Поиск по модели">
+<select id="group" aria-label="Серия"><option value="">Все серии</option></select>
+<button class="clear" id="clear">Сбросить</button></div>
+<div id="count" aria-live="polite"></div>
+</div>
+<div id="cards"></div>
+<button class="btn dark" id="more" hidden>Показать ещё</button>
+</section>
+<section id="guide" class="wrap section"><h2>Как выбрать электровелосипед</h2>
+<div class="guides">
+<article><svg viewBox="0 0 24 24"><path d="M3 21V7h8v14M11 3h9v18M1 21h22M6 11h2m-2 4h2m6-8h3m-3 4h3m-3 4h3"/></svg><h3>Для города</h3><p>Если дома нет лифта, проверьте вес велосипеда и можно ли снять аккумулятор перед подъёмом.</p><button data-ask="для города">Подобрать для города ↗</button></article>
+<article><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4h8v3M2 12q10 4 20 0M12 12v4"/></svg><h3>Для работы</h3><p>Сложите вес водителя и груза. Сравните результат с допустимой нагрузкой и проверьте крепление багажника.</p><button data-ask="для работы">Подобрать для работы ↗</button></article>
+<article><svg viewBox="0 0 24 24"><circle cx="5" cy="18" r="3"/><circle cx="19" cy="6" r="3"/><path d="M8 18h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8"/></svg><h3>Для долгих поездок</h3><p>Посчитайте путь туда и обратно. Спросите, при какой скорости, нагрузке и температуре измеряли запас хода.</p><button data-ask="для дальних поездок">Подобрать для поездок ↗</button></article>
+</div></section>
+<section class="wrap section faq" id="faq"><h2>Частые вопросы</h2>
+<div><details><summary>Как узнать цену и наличие в Коврове?</summary><p>Скопируйте запрос с названием модели и отправьте его в сообщество магазина в VK. Укажите нужную комплектацию.</p></details>
+<details><summary>Чем могут отличаться версии одной модели?</summary><p>Проверьте маркировку батареи, мощность двигателя, тормоза и комплект поставки. Даже у моделей с похожим названием эти параметры могут различаться.</p></details>
+<details><summary>Что указать для подбора?</summary><p>Напишите, сколько километров проезжаете за день, есть ли на маршруте подъёмы и где вы будете заряжать велосипед. Добавьте желаемый бюджет.</p></details></div>
+</section>
+</main>
+<footer><div class="wrap bar"><a class="logo" href="#start"><b>33</b>igrushki</a><span>Ковров, Владимирская область</span><a href="https://vk.ru/33igrushki33" target="_blank" rel="noopener noreferrer">Магазин в VK ↗</a></div></footer>
+<dialog aria-labelledby="heading"><form method="dialog"><button aria-label="Закрыть">×</button></form><h2 id="heading"></h2><div id="body"></div></dialog>
+</body>
+</html>
