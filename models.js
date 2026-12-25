@@ -13,7 +13,7 @@ window.catalog = [
   "weight": "6.5/7.5",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m1.jpg",
   "slug": "m1",
   "checked": "2026-12-25",
   "published": true
@@ -32,7 +32,7 @@ window.catalog = [
   "weight": "32.2/38.6",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m2.jpg",
   "slug": "m2",
   "checked": "2026-12-25",
   "published": true
@@ -51,7 +51,7 @@ window.catalog = [
   "weight": "22/27",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m3.jpg",
   "slug": "m3",
   "checked": "2026-12-25",
   "published": true
@@ -70,7 +70,7 @@ window.catalog = [
   "weight": "43/56.5",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m4.jpg",
   "slug": "m4",
   "checked": "2026-12-25",
   "published": true
@@ -89,7 +89,7 @@ window.catalog = [
   "weight": "67/81",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m5.jpg",
   "slug": "m5",
   "checked": "2026-12-25",
   "published": true
@@ -108,7 +108,7 @@ window.catalog = [
   "weight": "40/47.5",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m6.jpg",
   "slug": "m6",
   "checked": "2026-12-25",
   "published": true
@@ -127,7 +127,7 @@ window.catalog = [
   "weight": "40/50",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m7.jpg",
   "slug": "m7",
   "checked": "2026-12-25",
   "published": true
@@ -146,7 +146,7 @@ window.catalog = [
   "weight": "51/56",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m8.jpg",
   "slug": "m8",
   "checked": "2026-12-25",
   "published": true
@@ -165,7 +165,7 @@ window.catalog = [
   "weight": "29.5/35",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m9.jpg",
   "slug": "m9",
   "checked": "2026-12-25",
   "published": true
@@ -184,7 +184,7 @@ window.catalog = [
   "weight": "33.5/39",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m10.jpg",
   "slug": "m10",
   "checked": "2026-12-25",
   "published": true
@@ -203,7 +203,7 @@ window.catalog = [
   "weight": "30.5/36",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m11.jpg",
   "slug": "m11",
   "checked": "2026-12-25",
   "published": true
@@ -222,7 +222,7 @@ window.catalog = [
   "weight": "33.5/39.5",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m12.jpg",
   "slug": "m12",
   "checked": "2026-12-25",
   "published": true
@@ -241,7 +241,7 @@ window.catalog = [
   "weight": "26.5/31",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m13.jpg",
   "slug": "m13",
   "checked": "2026-12-25",
   "published": true
@@ -260,7 +260,7 @@ window.catalog = [
   "weight": "30/35",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m14.jpg",
   "slug": "m14",
   "checked": "2026-12-25",
   "published": true
@@ -279,7 +279,7 @@ window.catalog = [
   "weight": "26/29",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m15.jpg",
   "slug": "m15",
   "checked": "2026-12-25",
   "published": true
@@ -298,7 +298,7 @@ window.catalog = [
   "weight": "33/38",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m16.jpg",
   "slug": "m16",
   "checked": "2026-12-25",
   "published": true
@@ -317,7 +317,7 @@ window.catalog = [
   "weight": "37/42",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m17.jpg",
   "slug": "m17",
   "checked": "2026-12-25",
   "published": true
@@ -336,7 +336,7 @@ window.catalog = [
   "weight": "45/50",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m18.jpg",
   "slug": "m18",
   "checked": "2026-12-25",
   "published": true
@@ -374,7 +374,7 @@ window.catalog = [
   "weight": "2026-12-16 00:00:00",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m20.jpg",
   "slug": "m20",
   "checked": "2026-12-25",
   "published": true
@@ -393,7 +393,7 @@ window.catalog = [
   "weight": "35/41",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m21.jpg",
   "slug": "m21",
   "checked": "2026-12-25",
   "published": true
@@ -412,7 +412,7 @@ window.catalog = [
   "weight": "55/65",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m22.jpg",
   "slug": "m22",
   "checked": "2026-12-25",
   "published": true
@@ -431,7 +431,7 @@ window.catalog = [
   "weight": "18/22",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m23.jpg",
   "slug": "m23",
   "checked": "2026-12-25",
   "published": true
@@ -450,7 +450,7 @@ window.catalog = [
   "weight": "21/26",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m24.jpg",
   "slug": "m24",
   "checked": "2026-12-25",
   "published": true
@@ -488,7 +488,7 @@ window.catalog = [
   "weight": "31/36",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m26.jpg",
   "slug": "m26",
   "checked": "2026-12-25",
   "published": true
@@ -507,7 +507,7 @@ window.catalog = [
   "weight": "26/32",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m27.jpg",
   "slug": "m27",
   "checked": "2026-12-25",
   "published": true
@@ -526,7 +526,7 @@ window.catalog = [
   "weight": "32/35",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m28.jpg",
   "slug": "m28",
   "checked": "2026-12-25",
   "published": true
@@ -545,7 +545,7 @@ window.catalog = [
   "weight": "36/42",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m29.jpg",
   "slug": "m29",
   "checked": "2026-12-25",
   "published": true
@@ -564,7 +564,7 @@ window.catalog = [
   "weight": "29/31",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m30.jpg",
   "slug": "m30",
   "checked": "2026-12-25",
   "published": true
@@ -583,7 +583,7 @@ window.catalog = [
   "weight": "27.5/33",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m31.jpg",
   "slug": "m31",
   "checked": "2026-12-25",
   "published": true
@@ -602,7 +602,7 @@ window.catalog = [
   "weight": "60/72",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m32.jpg",
   "slug": "m32",
   "checked": "2026-12-25",
   "published": true
@@ -621,7 +621,7 @@ window.catalog = [
   "weight": "92.5/111",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m33.jpg",
   "slug": "m33",
   "checked": "2026-12-25",
   "published": true
@@ -640,7 +640,7 @@ window.catalog = [
   "weight": "46/60",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m34.jpg",
   "slug": "m34",
   "checked": "2026-12-25",
   "published": true
@@ -659,7 +659,7 @@ window.catalog = [
   "weight": "54/78",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m35.jpg",
   "slug": "m35",
   "checked": "2026-12-25",
   "published": true
@@ -678,7 +678,7 @@ window.catalog = [
   "weight": "82/93",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m36.jpg",
   "slug": "m36",
   "checked": "2026-12-25",
   "published": true
@@ -716,7 +716,7 @@ window.catalog = [
   "weight": "28/33",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m38.jpg",
   "slug": "m38",
   "checked": "2026-12-25",
   "published": true
@@ -735,7 +735,7 @@ window.catalog = [
   "weight": "23/26",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m39.jpg",
   "slug": "m39",
   "checked": "2026-12-25",
   "published": true
@@ -754,7 +754,7 @@ window.catalog = [
   "weight": "21/24",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m40.jpg",
   "slug": "m40",
   "checked": "2026-12-25",
   "published": true
@@ -773,7 +773,7 @@ window.catalog = [
   "weight": "26/30",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m41.jpg",
   "slug": "m41",
   "checked": "2026-12-25",
   "published": true
@@ -792,7 +792,7 @@ window.catalog = [
   "weight": "52/60",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m42.jpg",
   "slug": "m42",
   "checked": "2026-12-25",
   "published": true
@@ -830,7 +830,7 @@ window.catalog = [
   "weight": "59/66",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m44.jpg",
   "slug": "m44",
   "checked": "2026-12-25",
   "published": true
@@ -849,7 +849,7 @@ window.catalog = [
   "weight": "64/72",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m45.jpg",
   "slug": "m45",
   "checked": "2026-12-25",
   "published": true
@@ -868,7 +868,7 @@ window.catalog = [
   "weight": "60/66",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m46.jpg",
   "slug": "m46",
   "checked": "2026-12-25",
   "published": true
@@ -887,7 +887,7 @@ window.catalog = [
   "weight": "57/63",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m47.jpg",
   "slug": "m47",
   "checked": "2026-12-25",
   "published": true
@@ -906,7 +906,7 @@ window.catalog = [
   "weight": "31/37",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m48.jpg",
   "slug": "m48",
   "checked": "2026-12-25",
   "published": true
@@ -925,7 +925,7 @@ window.catalog = [
   "weight": "31/37",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m49.jpg",
   "slug": "m49",
   "checked": "2026-12-25",
   "published": true
@@ -944,7 +944,7 @@ window.catalog = [
   "weight": "43/55",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m50.jpg",
   "slug": "m50",
   "checked": "2026-12-25",
   "published": true
@@ -963,7 +963,7 @@ window.catalog = [
   "weight": "48/59",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m51.jpg",
   "slug": "m51",
   "checked": "2026-12-25",
   "published": true
@@ -982,7 +982,7 @@ window.catalog = [
   "weight": "45/55",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m52.jpg",
   "slug": "m52",
   "checked": "2026-12-25",
   "published": true
@@ -1001,7 +1001,7 @@ window.catalog = [
   "weight": "52/61",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m53.jpg",
   "slug": "m53",
   "checked": "2026-12-25",
   "published": true
@@ -1020,7 +1020,7 @@ window.catalog = [
   "weight": "62/68",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m54.jpg",
   "slug": "m54",
   "checked": "2026-12-25",
   "published": true
@@ -1039,7 +1039,7 @@ window.catalog = [
   "weight": "62/68",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m55.jpg",
   "slug": "m55",
   "checked": "2026-12-25",
   "published": true
@@ -1058,7 +1058,7 @@ window.catalog = [
   "weight": "64/88",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m56.jpg",
   "slug": "m56",
   "checked": "2026-12-25",
   "published": true
@@ -1096,7 +1096,7 @@ window.catalog = [
   "weight": "60/77",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m58.jpg",
   "slug": "m58",
   "checked": "2026-12-25",
   "published": true
@@ -1115,7 +1115,7 @@ window.catalog = [
   "weight": "60/68.5",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m59.jpg",
   "slug": "m59",
   "checked": "2026-12-25",
   "published": true
@@ -1134,7 +1134,7 @@ window.catalog = [
   "weight": "69/87",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m60.jpg",
   "slug": "m60",
   "checked": "2026-12-25",
   "published": true
@@ -1153,7 +1153,7 @@ window.catalog = [
   "weight": "60/65",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m61.jpg",
   "slug": "m61",
   "checked": "2026-12-25",
   "published": true
@@ -1172,7 +1172,7 @@ window.catalog = [
   "weight": "79/104",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m62.jpg",
   "slug": "m62",
   "checked": "2026-12-25",
   "published": true
@@ -1191,7 +1191,7 @@ window.catalog = [
   "weight": "78/95",
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/kugoo/m63.jpg",
   "slug": "m63",
   "checked": "2026-12-25",
   "published": true
@@ -1210,7 +1210,7 @@ window.catalog = [
   "weight": 65.0,
   "price": 51100.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m64.jpg",
   "slug": "m64",
   "checked": "2026-12-25",
   "published": true
@@ -1229,7 +1229,7 @@ window.catalog = [
   "weight": 68.0,
   "price": 67200.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m65.jpg",
   "slug": "m65",
   "checked": "2026-12-25",
   "published": true
@@ -1248,7 +1248,7 @@ window.catalog = [
   "weight": 35.0,
   "price": 33000.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m66.jpg",
   "slug": "m66",
   "checked": "2026-12-25",
   "published": true
@@ -1267,7 +1267,7 @@ window.catalog = [
   "weight": 32.0,
   "price": null,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m67.jpg",
   "slug": "m67",
   "checked": "2026-12-25",
   "published": true
@@ -1286,7 +1286,7 @@ window.catalog = [
   "weight": 32.0,
   "price": 46200.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m68.jpg",
   "slug": "m68",
   "checked": "2026-12-25",
   "published": true
@@ -1305,7 +1305,7 @@ window.catalog = [
   "weight": "",
   "price": 55000.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m69.jpg",
   "slug": "m69",
   "checked": "2026-12-25",
   "published": true
@@ -1324,7 +1324,7 @@ window.catalog = [
   "weight": 40.0,
   "price": 72600.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m70.jpg",
   "slug": "m70",
   "checked": "2026-12-25",
   "published": true
@@ -1343,7 +1343,7 @@ window.catalog = [
   "weight": 43.0,
   "price": 76000.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m71.jpg",
   "slug": "m71",
   "checked": "2026-12-25",
   "published": true
@@ -1362,7 +1362,7 @@ window.catalog = [
   "weight": 48.0,
   "price": 92500.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m72.jpg",
   "slug": "m72",
   "checked": "2026-12-25",
   "published": true
@@ -1381,7 +1381,7 @@ window.catalog = [
   "weight": 35.0,
   "price": 73000.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m73.jpg",
   "slug": "m73",
   "checked": "2026-12-25",
   "published": true
@@ -1400,7 +1400,7 @@ window.catalog = [
   "weight": 35.0,
   "price": 64000.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m74.jpg",
   "slug": "m74",
   "checked": "2026-12-25",
   "published": true
@@ -1419,7 +1419,7 @@ window.catalog = [
   "weight": 35.0,
   "price": 66000.0,
   "stock": "Уточнить наличие",
-  "photo": null,
+  "photo": "photos/gt/m75.jpg",
   "slug": "m75",
   "checked": "2026-12-25",
   "published": true
